@@ -1,0 +1,24 @@
+{
+  "products": {},
+  "coupons": {},
+  "users": {},
+  "orders": [],
+  "pending_orders": [],
+  "ratings": [],
+  "pix": {},
+  "settings": {
+    "store_title": "123",
+    "store_description": "Clique em Comprar, escolha o produto e confirme o pedido antes de gerar o Pix.",
+    "store_image": "",
+    "store_channel_id": 1499858959581053103,
+    "store_message_id": 1500882405198921818
+  },
+  "carts": {},
+  "cart_coupons": {},
+  "tickets": {},
+  "counters": {
+    "product": 0,
+    "order": 0,
+    "ticket": 0
+  }
+}

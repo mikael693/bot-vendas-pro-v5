@@ -1,0 +1,179 @@
+{
+  "products": {
+    "PROD0001": {
+      "id": "PROD0001",
+      "name": "MIKAEL XITS",
+      "description": "XIT FREE FIRE",
+      "price": 9.99,
+      "stock": 6,
+      "image": "",
+      "delivery": "120347",
+      "updated_at": "2026-05-03T22:45:01+00:00"
+    },
+    "PROD0003": {
+      "id": "PROD0003",
+      "name": "123",
+      "description": "123",
+      "price": 123.0,
+      "stock": 123,
+      "image": "",
+      "delivery": "",
+      "updated_at": "2026-05-03T23:28:05+00:00"
+    }
+  },
+  "coupons": {},
+  "users": {
+    "1283774151487656007": {
+      "history": [
+        {
+          "id": "PIX00001",
+          "number": 1,
+          "buyer_id": 1283774151487656007,
+          "buyer": "mikael_dc",
+          "items": [
+            {
+              "product_id": "PROD0001",
+              "name": "MIKAEL XITS",
+              "price": 9.99,
+              "quantity": 4,
+              "line_total": 39.96,
+              "image": ""
+            }
+          ],
+          "subtotal": 39.96,
+          "total": 39.96,
+          "coupon": null,
+          "status": "paid",
+          "date": "2026-05-03T22:46:12+00:00",
+          "channel_id": 1500629577981100083,
+          "payload": "00020126360014br.gov.bcb.pix011412311241324234520400005303986540539.965802BR5906MIKAEL6009SAO PAULO62120508PIX0000163040094",
+          "pix_generated_at": "2026-05-03T22:46:36+00:00",
+          "approved_at": "2026-05-03T22:46:49+00:00",
+          "approved_by": "mikael_dc"
+        }
+      ]
+    }
+  },
+  "orders": [
+    {
+      "id": "PIX00001",
+      "number": 1,
+      "buyer_id": 1283774151487656007,
+      "buyer": "mikael_dc",
+      "items": [
+        {
+          "product_id": "PROD0001",
+          "name": "MIKAEL XITS",
+          "price": 9.99,
+          "quantity": 4,
+          "line_total": 39.96,
+          "image": ""
+        }
+      ],
+      "subtotal": 39.96,
+      "total": 39.96,
+      "coupon": null,
+      "status": "paid",
+      "date": "2026-05-03T22:46:12+00:00",
+      "channel_id": 1500629577981100083,
+      "payload": "00020126360014br.gov.bcb.pix011412311241324234520400005303986540539.965802BR5906MIKAEL6009SAO PAULO62120508PIX0000163040094",
+      "pix_generated_at": "2026-05-03T22:46:36+00:00",
+      "approved_at": "2026-05-03T22:46:49+00:00",
+      "approved_by": "mikael_dc"
+    }
+  ],
+  "pending_orders": [
+    {
+      "id": "PIX00001",
+      "number": 1,
+      "buyer_id": 1283774151487656007,
+      "buyer": "mikael_dc",
+      "items": [
+        {
+          "product_id": "PROD0001",
+          "name": "MIKAEL XITS",
+          "price": 9.99,
+          "quantity": 4,
+          "line_total": 39.96,
+          "image": ""
+        }
+      ],
+      "subtotal": 39.96,
+      "total": 39.96,
+      "coupon": null,
+      "status": "paid",
+      "date": "2026-05-03T22:46:12+00:00",
+      "channel_id": 1500629577981100083,
+      "payload": "00020126360014br.gov.bcb.pix011412311241324234520400005303986540539.965802BR5906MIKAEL6009SAO PAULO62120508PIX0000163040094",
+      "pix_generated_at": "2026-05-03T22:46:36+00:00",
+      "approved_at": "2026-05-03T22:46:49+00:00",
+      "approved_by": "mikael_dc"
+    }
+  ],
+  "ratings": [
+    {
+      "order_id": "PIX00001",
+      "user_id": 1283774151487656007,
+      "user": "mikael_dc",
+      "stars": 1,
+      "date": "2026-05-03T22:47:02+00:00"
+    }
+  ],
+  "pix": {
+    "key": "12311241324234",
+    "name": "MIKAEL",
+    "updated_at": "2026-05-03T22:46:33+00:00"
+  },
+  "settings": {
+    "store_title": "VIRTZADA CHEATS",
+    "store_description": "Clique em Comprar, escolha o produto e confirme o pedido antes de gerar o Pix.",
+    "store_image": "",
+    "store_channel_id": 1499858959581053103,
+    "store_message_id": 1500631185746034789,
+    "ticket_title": "MIKAEL",
+    "ticket_description": "TICKET",
+    "ticket_image": "",
+    "ticket_options": [
+      "SUPORTE",
+      "PAGAMENTO",
+      "DÚVIDAS"
+    ],
+    "ticket_footer": "AZUL"
+  },
+  "carts": {
+    "1283774151487656007": [
+      {
+        "product_id": "PROD0002",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD0001",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD0003",
+        "quantity": 1
+      }
+    ]
+  },
+  "cart_coupons": {},
+  "tickets": {
+    "TICKET00001": {
+      "id": "TICKET00001",
+      "number": 1,
+      "channel_id": 1500628976778084515,
+      "user_id": 1283774151487656007,
+      "user": "mikael_dc",
+      "reason": "Suporte geral",
+      "status": "closed",
+      "created_at": "2026-05-03T22:43:49+00:00",
+      "last_activity": "2026-05-03T22:43:49+00:00",
+      "closed_at": "2026-05-03T22:43:52+00:00"
+    }
+  },
+  "counters": {
+    "product": 3,
+    "order": 1,
+    "ticket": 1
+  }
+}
